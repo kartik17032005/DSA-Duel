@@ -1,6 +1,6 @@
-# DSA Duel ⚔️
+# DSA Duel Backend ⚔️
 
-DSA Duel is a competitive coding platform that transforms Data Structures & Algorithms practice into an engaging, gamified experience. Users can compete in coding duels, climb Elo-based rankings, maintain streaks, unlock new topics through progression, and receive detailed explanations to strengthen problem-solving skills.
+DSA Duel Backend is a Spring Boot powered REST API that drives the DSA Duel ecosystem. It manages authentication, user profiles, rankings, matchmaking, streak tracking, topic progression, and other core platform functionality for the Android application.
 
 ## 🚀 Features
 
@@ -21,16 +21,16 @@ DSA Duel is a competitive coding platform that transforms Data Structures & Algo
 ### Gamification
 
 * Daily Streak Tracking
-* Achievement-Based Progression
 * Topic Unlock System
 * Performance Analytics
+* Learning Progress Tracking
 
 ### Learning Experience
 
-* Structured Topic Roadmap
-* Detailed Problem Explanations
-* Progress Tracking
+* Structured DSA Roadmap
+* Topic-wise Progress Management
 * Personalized Learning Journey
+* RESTful API Architecture
 
 ## 🛠️ Tech Stack
 
@@ -68,6 +68,12 @@ src
 
 Most coding platforms focus solely on solving problems. DSA Duel introduces competition, progression, and gamification to make DSA preparation more engaging and motivating for students preparing for placements and coding interviews.
 
+## 📱 Android Application
+
+Frontend Repository:
+
+https://github.com/kartik17032005/dsa-duel-android
+
 ## 🔮 Future Enhancements
 
 * Real-Time Coding Battles
@@ -77,4 +83,3 @@ Most coding platforms focus solely on solving problems. DSA Duel introduces comp
 * Achievement Badges
 * Performance Insights Dashboard
 
-GitHub: https://github.com/kartik17032005
